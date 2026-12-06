@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "lib-1940-1949-article",
     "section": "",
-    "text": "Aroian, L. A. (1947). The probability function of the product of two\nnormally distributed variables. The Annals of Mathematical\nStatistics, 18(2), 265–271. https://doi.org/10.1214/aoms/1177730442",
+    "text": "Aroian, L. A. (1947). The probability function of the product of two\nnormally distributed variables. The Annals of Mathematical\nStatistics, 18(2), 265–271. https://doi.org/10.1214/aoms/1177730442\n\n\nQuenouille, M. H. (1949). Problems in plane sampling. The Annals of\nMathematical Statistics, 20(3), 355–375. https://doi.org/10.1214/aoms/1177729989\n\n\nWald, A. (1943). Tests of statistical hypotheses concerning several\nparameters when the number of observations is large. Transactions of\nthe American Mathematical Society, 54(3), 426–482. https://doi.org/10.1090/s0002-9947-1943-0012401-3",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>References</span>"
     ]
@@ -14,7 +14,7 @@
     "href": ".setup/quarto/tags/tags.html",
     "title": "Library Tags",
     "section": "",
-    "text": "key\nannotation\nkeywords\n\n\n\n\nAroian-1947\nmediation, mediation-delta\nNA",
+    "text": "key\nannotation\nkeywords\n\n\n\n\nAroian-1947\nmediation, mediation-delta\nNA\n\n\nQuenouille-1949\njackknife\nNA\n\n\nWald-1943\nwald\nNA",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Library Tags</span>"
     ]
